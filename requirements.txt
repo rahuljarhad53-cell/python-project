@@ -1,0 +1,1 @@
+# No external packages required. Tkinter and sqlite3 are part of Python's standard library.
